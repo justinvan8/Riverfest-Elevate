@@ -1,0 +1,2 @@
+cd "C:/Users/justi/.antigravity/Wichita Riverfest Case Study/dashboard"
+npm run dev

@@ -1,0 +1,19 @@
+{
+  "name": "riverfest-simulation",
+  "version": "0.1.0",
+  "description": "Backend prototype – Wichita Riverfest drinker swarm simulation (MiroFish-style)",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js",
+    "test": "node test/runTests.js"
+  },
+  "author": "Antigravity",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "seedrandom": "^3.0.5"
+  },
+  "keywords": [],
+  "type": "commonjs"
+}
